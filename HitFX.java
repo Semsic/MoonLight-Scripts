@@ -1,12 +1,3 @@
-// @name HitFX
-// @version 1.1
-// @author Semsic
-// @description Mostra o dano que o player causou em formato flutuante
-
-// Nota: NÃO declare "public class ... extends ScriptDefaults" aqui.
-// O sistema wraps este código automaticamente dentro de uma classe que já
-// estende ScriptDefaults, importando keystrokesmod.script.model.* e java.util.*.
-
 // Cada indicador: [worldX, worldY, worldZ, dano, timestampMs(double)]
 private final List<double[]> indicators = new ArrayList<>();
 
@@ -20,7 +11,7 @@ private static final int   DISPLAY_MS = 1800; // duração do indicador em ms
 private static final float FLOAT_SPD  = 0.8f; // velocidade de subida (blocos/s)
 
 // ──────────────────────────────────────────────────────────────────────────
-// Evento: dispara quando o jogador ataca uma entidade
+// Evento: dispara quando o player ataca uma entidade
 // ──────────────────────────────────────────────────────────────────────────
 public boolean onAttackEntity(Entity target, Entity attacker) {
     if (attacker.isUser && target.isLiving && !target.isUser) {
