@@ -1,8 +1,3 @@
-// @name HitFX
-// @version 1.0
-// @author Semsic
-// @description Mostra o dano sofrido pelo jogador após cada hit em formato flutuante
-
 import keystrokesmod.script.ScriptDefaults;
 import keystrokesmod.script.model.*;
 import java.util.*;
@@ -22,7 +17,7 @@ public class HitFX extends ScriptDefaults {
     private static final float FLOAT_SPD = 0.8f;   // blocos por segundo (subida)
 
     // -----------------------------------------------------------------------
-    // Evento: dispara quando o jogador ataca uma entidade
+    // Evento: quando jogador ataca uma entidade
     // -----------------------------------------------------------------------
     public boolean onAttackEntity(Entity target, Entity attacker) {
         if (attacker.isUser && target.isLiving && !target.isUser) {
